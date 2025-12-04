@@ -1,0 +1,13 @@
+{
+	"Num": 1341,
+	"Link": "",
+	"Title": "Types of Editors",
+	"SafeTitle": "",
+	"Alt": "m-x machineofdeath-mode",
+	"Year": "2014",
+	"Month": "3",
+	"Day": "12",
+	"News": "",
+	"Transcript": "WYSIWYG\nWhat you see is what you get\n[[Two boxes, the first labeled \"What you see:\" contains an italic \"Hi\", the second labeled \"What you get:\" contains an italic \"Hi\".]]\n\nWYSINWYG\nWhat you see is not what you get\n[[Two boxes, the first labeled \"What you see:\" contains \"\u003cem\u003eHi\u003c\nem\u003e\", the second labeled \"What you get:\" contains an italic \"Hi\".]]\n\nWYSITUTWYG\nWhat you see is totally unrelated to what you get\n[[Two boxes, the first labeled \"What you see:\" contains \"\u003cem\u003eHi\u003c\nem\u003e\", the second labeled \"What you get:\" contains \"The HORSE is a noble animal.\"]]\n\nWYSIHYD\nWhat you see is how you die\n[[Two boxes, the first labeled \"What you see:\" contains \"EATEN BY WOLVES\" as white text on a black background, the second labeled \"What you get:\" without a border is says \"eaten by wolves\".]]\n\n\n{{Title text: m-x machineofdeath-mode}}",
+	"Img": "https://imgs.xkcd.com/comics/types_of_editors.png"
+}

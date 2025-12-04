@@ -1,0 +1,13 @@
+{
+	"Num": 1312,
+	"Link": "",
+	"Title": "Haskell",
+	"SafeTitle": "",
+	"Alt": "The problem with Haskell is that it's a language built on lazy evaluation and nobody's actually called for it.",
+	"Year": "2014",
+	"Month": "1",
+	"Day": "3",
+	"News": "",
+	"Transcript": "[[Two people are conversing.]]\nPerson #1: Code written in Haskell is guaranteed to have no side effects.\nPerson #2: ...because no one will ever run it?\n \n{{Title text: The problem with Haskell is that it's a language built on lazy evaluation and nobody's actually called for it.}}",
+	"Img": "https://imgs.xkcd.com/comics/haskell.png"
+}

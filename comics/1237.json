@@ -1,0 +1,13 @@
+{
+	"Num": 1237,
+	"Link": "",
+	"Title": "QR Code",
+	"SafeTitle": "",
+	"Alt": "Remember, the installer is watching the camera for the checksum it generated, so you have to scan it using your own phone.",
+	"Year": "2013",
+	"Month": "7",
+	"Day": "12",
+	"News": "",
+	"Transcript": "[[A smartphone.  On the display, the following text: \"To continue installing, scan this code. 12 seconds remaining\".  A particularly recursive QR code is displayed on the screen]]\nHow to freak out a mobile app user.\n\n{{Title text: Remember, the installer is watching the camera for the checksum it generated, so you have to scan it using your own phone.}}",
+	"Img": "https://imgs.xkcd.com/comics/qr_code.png"
+}

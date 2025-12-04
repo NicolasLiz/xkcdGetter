@@ -1,0 +1,13 @@
+{
+	"Num": 138,
+	"Link": "",
+	"Title": "Pointers",
+	"SafeTitle": "",
+	"Alt": "Every computer, at the unreachable memory address 0x-1, stores a secret.  I found it, and it is that all humans ar-- SEGMENTATION FAULT.",
+	"Year": "2006",
+	"Month": "8",
+	"Day": "7",
+	"News": "",
+	"Transcript": "[[A person is playing a video game, with Hat Guy standing behind him.]]\nPerson: Man, I suck at this game. Can you give me a few pointers?\nHat Guy: 0x3A28213A 0x6339392C, 0x7363682E.\nPerson: I hate you.\n{{alt: Every computer, at the unreachable memory address 0x-1, stores a secret. I found it, and it is that all humans ar--SEGMENTATION FAULT.}}",
+	"Img": "https://imgs.xkcd.com/comics/pointers.png"
+}

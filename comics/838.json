@@ -1,0 +1,13 @@
+{
+	"Num": 838,
+	"Link": "",
+	"Title": "Incident",
+	"SafeTitle": "",
+	"Alt": "He sees you when you're sleeping, he knows when you're awake, he's copied on /var/spool/mail/root, so be good for goodness' sake.",
+	"Year": "2010",
+	"Month": "12",
+	"Day": "24",
+	"News": "",
+	"Transcript": "[[Someone is sitting at a computer.  The computer's prompt is shown.]]\nrobm@homebox~$ sudo su\nPassword:\nrobm is not in the sudoers file. This incident will be reported.\nrobm@homebox~$ \n\n[[A second person approaches.]]\nPerson: Hey -- who does sudo report these \"incidents\" \nto\n?\nSecond person: You know, I've never checked.\n\n[[Santa Claus is sitting at a desk supported by candy canes, with a red monitor.  On the wall are two lists labeled 'naughty' and 'nice'.  He is adding a name to the 'naughty' list.]]\n\n{{Title text: He sees you when you're sleeping, he knows when you're awake, he's copied on \nvar\nspool\nmail\nroot, so be good for goodness' sake.}}",
+	"Img": "https://imgs.xkcd.com/comics/incident.png"
+}

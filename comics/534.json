@@ -1,0 +1,13 @@
+{
+	"Num": 534,
+	"Link": "",
+	"Title": "Genetic Algorithms",
+	"SafeTitle": "",
+	"Alt": "Just make sure you don't have it maximize instead of minimize.",
+	"Year": "2009",
+	"Month": "1",
+	"Day": "23",
+	"News": "",
+	"Transcript": "[[Code displayed, presumably from an IDE]]\ndef getSolutionCosts(navigationCode):\n    fuelStopCost = 15\n    extraComputationCost = 8\n[[There is a giant arrow pointing to the next line]]\n    thisAlgorithmBecomingSkynetCost = 999999999\n    waterCrossingCost = 45\nNarration: Genetic algorithms tip: *Always* include this in your fitness function.\n{{title text: Just make sure you don't have it maximize instead of minimize.}}",
+	"Img": "https://imgs.xkcd.com/comics/genetic_algorithms.png"
+}

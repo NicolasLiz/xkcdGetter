@@ -1,0 +1,13 @@
+{
+	"Num": 1195,
+	"Link": "",
+	"Title": "Flowchart",
+	"SafeTitle": "",
+	"Alt": "The way out is to use the marker you have to add a box that says 'get a marker' to the line between you and 'start', then add a 'no' line from the trap box to 'end'.",
+	"Year": "2013",
+	"Month": "4",
+	"Day": "5",
+	"News": "",
+	"Transcript": "[[A flowchart. The first box is rectangular and says \"START\" and has an arrow leading to a larger diamond-shaped box that reads, \"Hey, wait, this flowchart is a trap!\". There is an arrow labeled 'YES' leading from this box back to itself.]]\n \n{{Title text: The way out is to use the marker you have to add a box that says 'get a marker' to the line between you and 'start', then add a 'no' line from the trap box to 'end'.}}",
+	"Img": "https://imgs.xkcd.com/comics/flowchart.png"
+}

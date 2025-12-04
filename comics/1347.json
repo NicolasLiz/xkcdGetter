@@ -1,0 +1,13 @@
+{
+	"Num": 1347,
+	"Link": "",
+	"Title": "t Distribution",
+	"SafeTitle": "",
+	"Alt": "If data fails the Teacher's t test, you can just force it to take the test again until it passes.",
+	"Year": "2014",
+	"Month": "3",
+	"Day": "26",
+	"News": "",
+	"Transcript": "[[A physical bell-curve-shaped object labeled \"Student's t distribution\" is resting on a table. A figure is working with it and a piece of paper.]]\nFigure: hmm\n\n[[The figure looks at the piece of paper.]]\nFigure: ...nope.\n\n[[The figure picks up the object and begins to walk off the panel with it.]]\n\n[[The figure comes back onto the panel, now carrying an object shaped like a much more complex curve, with many symmetric spikes and dips, labeled \"Teacher's t distribution\".]]\n\n{{Title text: If data fails the Teacher's t test, you can just force it to take the test again until it passes.}}",
+	"Img": "https://imgs.xkcd.com/comics/t_distribution.png"
+}

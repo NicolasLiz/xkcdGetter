@@ -1,0 +1,13 @@
+{
+	"Num": 563,
+	"Link": "",
+	"Title": "Fermirotica",
+	"SafeTitle": "",
+	"Alt": "I love how Google handles dimensional analysis.  Stats are ballpark and vary wildly by time of day and whether your mom is in town.",
+	"Year": "2009",
+	"Month": "4",
+	"Day": "1",
+	"News": "There are xkcd prints available in the \u003ca href=\"https://store.xkcd.com/\"\u003estore\u003c/a\u003e.\u003cbr /\u003e\u003ca href=\"https://www.google.com/search?hl=en\u0026q=sqrt(2%2F(pi*18000%2F(mi^2)*80%2Fyear*30+minutes)\"\u003eExample Google sex calculation\u003c/a\u003e.",
+	"Transcript": "Pd   Regional Population Density (e.g. 18,600\nmi^2)\nXf   Average Person's Frequency of Sex (e.g. 80\nYear)\nXd   Average Duration of Se (e.g. 30 Minutes)\nr=sqrt(2\npi*Pd*Xr*Xd)\nOn average, someone within distance r of you is having sex\n[[Man standing at easel]]\nMan: Mmm, That probable couple 150 meters away is so hot.  Oh yeah, theoretically work it, baby.\nFrom out of frame: Hey! No statistical voyeurism!\n{{Alt Text: I love how google handles dimensional analysis.  Stats are ballpark and vary wildly based on time of day and whether your mom is in town.}}",
+	"Img": "https://imgs.xkcd.com/comics/fermirotica.png"
+}

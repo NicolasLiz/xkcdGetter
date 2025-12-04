@@ -1,0 +1,13 @@
+{
+	"Num": 1266,
+	"Link": "",
+	"Title": "Halting Problem",
+	"SafeTitle": "",
+	"Alt": "I found a counterexample to the claim that all things must someday die, but I don't know how to show it to anyone.",
+	"Year": "2013",
+	"Month": "9",
+	"Day": "18",
+	"News": "",
+	"Transcript": "((Today's strip is in the form of a short computer program.))\nDefine doesithalt(program): { return true; }\nThe big picture solution to the halting problem\n\n{{Title text: I found a counterexample to the claim that all things must someday die, but I don't know how to show it to anyone.}}",
+	"Img": "https://imgs.xkcd.com/comics/halting_problem.png"
+}

@@ -1,0 +1,13 @@
+{
+	"Num": 937,
+	"Link": "",
+	"Title": "TornadoGuard",
+	"SafeTitle": "",
+	"Alt": "The bug report was marked 'could not reproduce'.",
+	"Year": "2011",
+	"Month": "8",
+	"Day": "12",
+	"News": "",
+	"Transcript": "((The comic is a single panel which resembles a reviews page for a mobile phone application))\n\nApplication name: Tornado Guard\nAuthor: DroidCoder2187\nDescription: Plays a loud alert sound when there is a tornado warning for your area.\nRating: 4 out of 5 stars. (Based on 4 reviews)\nUser Reviews:\nReviewer 1: \u003c\u003cRated 5 stars\u003e\u003e Good UI! Many alert choices.\nReviewer 2: \u003c\u003cRated 5 stars\u003e\u003e Running great, no crashes\nReviewer 3: \u003c\u003cRated 5 stars\u003e\u003e I like how you can set multiple locations\nReviewer 4: \u003c\u003cRated 1 star\u003e\u003e App did not warn me about tornado.\n\n[[The caption below the comic reads: The problem with averaging star ratings]]\n\n{{Title text: The bug report was marked 'could not reproduce'.}}",
+	"Img": "https://imgs.xkcd.com/comics/tornadoguard.png"
+}

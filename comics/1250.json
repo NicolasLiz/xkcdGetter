@@ -1,0 +1,13 @@
+{
+	"Num": 1250,
+	"Link": "",
+	"Title": "Old Accounts",
+	"SafeTitle": "",
+	"Alt": "If you close an account while it's still friends with people, it contributes to database linkage accumulation slowdown, which is a major looming problem for web infrastructure and definitely not a thing I just made up.",
+	"Year": "2013",
+	"Month": "8",
+	"Day": "12",
+	"News": "",
+	"Transcript": "[[A figure sits at a desk, using a laptop.]]\nThe Internet is filled with derelict accounts aggregating news about friends long forgotten. \n\u003c\u003cClick\u003e\u003e\nLaptop: Uhh, is everything OK?\n\u003c\u003cClick\u003e\u003e\nLaptop: Dude, what the Hell?\n\u003c\u003cClick\u003e\u003e\nWhen you find yourself drifting away from a community, remember to clean up after yourself by slowly unfriending everyone, one by one, in the reverse order that you added them.\n\n{{Title text: If you close an account while it's still friends with people, it contributes to database linkage accumulation slowdown, which is a major looming problem for web infrastructure and definitely not a thing I just made up.}}",
+	"Img": "https://imgs.xkcd.com/comics/old_accounts.png"
+}

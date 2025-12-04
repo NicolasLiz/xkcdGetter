@@ -1,0 +1,13 @@
+{
+	"Num": 1537,
+	"Link": "",
+	"Title": "Types",
+	"SafeTitle": "",
+	"Alt": "colors.rgb(\"blue\") yields \"#0000FF\". colors.rgb(\"yellowish blue\") yields NaN. colors.sort() yields \"rainbow\"",
+	"Year": "2015",
+	"Month": "6",
+	"Day": "12",
+	"News": "",
+	"Transcript": "My new language is great, but it has a few quirks regarding type:\n[[Gray and white type on a black background.]]\n [1]\u003e 2 + \"2\"\n  =\u003e  \"4\"\n [2]\u003e \"2\" + [ ]\n  =\u003e  \"[2]}\n [3]   (2\n0)\n  =\u003e  NaN\n [4]\u003e (2\n0)+2\n  =\u003e  NaP\n [5]\u003e \"\"+\"\"\n  =\u003e  '\"+\"'\n [6]\u003e [1,2,3] + 2\n  =\u003e  FALSE\n [7]\u003e [1,2,3] +4\n  =\u003e  TRUE\n [8] 2\n(2-(3\n2 + 1\n2))\n  =\u003e  NaN.00000000000000013\n [9]\u003e RANGE(\" \")\n  =\u003e  (' \" ',  \"!\", \"  \", '\"')\n[10]\u003e +2\n  =\u003e  12\n[11]\u003e 2+2\n   =\u003e DONE\n[14]\u003e RANGE (1,5)\n   =\u003e  (1,4,3,4,5)\n[13]\u003e FLOOR(10.5)\n   =\u003e  |\n   =\u003e  |\n   =\u003e  |\n   =\u003e  |___10.5___ \n\n{{Title text: colors.rgb(\"blue\") yields \"#0000FF\". colors.rgb(\"yellowish blue\") yields NaN. colors.sort() yields \"rainbow\"}}",
+	"Img": "https://imgs.xkcd.com/comics/types.png"
+}

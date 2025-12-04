@@ -1,0 +1,13 @@
+{
+	"Num": 2256,
+	"Link": "",
+	"Title": "Bad Map Projection: South America",
+	"SafeTitle": "",
+	"Alt": "The projection does a good job preserving both distance and azimuth, at the cost of really exaggerating how many South Americas there are.",
+	"Year": "2020",
+	"Month": "1",
+	"Day": "17",
+	"News": "",
+	"Transcript": "",
+	"Img": "https://imgs.xkcd.com/comics/bad_map_projection_south_america.png"
+}

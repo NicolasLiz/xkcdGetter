@@ -1,0 +1,13 @@
+{
+	"Num": 1208,
+	"Link": "",
+	"Title": "Footnote Labyrinths",
+	"SafeTitle": "",
+	"Alt": "Every time you read this mouseover, toggle between interpreting nested footnotes as footnotes on footnotes and interpreting them as exponents (minus one, modulo 6, plus 1).",
+	"Year": "2013",
+	"Month": "5",
+	"Day": "6",
+	"News": "",
+	"Transcript": "... experiments to observe this and we found no[1[2]] evidence for it in our data.\n\n1: Ignore this\n2: Increment by 2 before following\n3: Not true[3[2]]\n4: Ibid.\n5: True[2[6[3]]]\n6: Actually a 1[2[2]]\n\nMy Hobby: Footnote Labyrinths\n\n{{Title text: Every time you read this mouseover, toggle between interpreting nested footnotes as footnotes on footnotes and interpreting them as exponents (minus one, modulo 6, plus 1).}}",
+	"Img": "https://imgs.xkcd.com/comics/footnote_labyrinths.png"
+}

@@ -1,0 +1,13 @@
+{
+	"Num": 303,
+	"Link": "",
+	"Title": "Compiling",
+	"SafeTitle": "",
+	"Alt": "'Are you stealing those LCDs?' 'Yeah, but I'm doing it while my code compiles.'",
+	"Year": "2007",
+	"Month": "8",
+	"Day": "15",
+	"News": "",
+	"Transcript": "{{ Title: The #1 Programmer Excuse for Legitimately Slacking Off: âMy code's compiling.â }}\n[[Two programmers are sword-fighting on office chairs in a hallway. An unseen manager calls them back to work through an open office door.]]\nManager: Hey! Get back to work!\nProgrammer 1: Compiling!\nManager: Oh. Carry on.\n{{ Alt: âAre you stealing those LCDs?â âYeah, but I'm doing it while my code compiles.â }}",
+	"Img": "https://imgs.xkcd.com/comics/compiling.png"
+}

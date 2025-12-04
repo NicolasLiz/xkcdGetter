@@ -1,0 +1,13 @@
+{
+	"Num": 1478,
+	"Link": "",
+	"Title": "P-Values",
+	"SafeTitle": "",
+	"Alt": "If all else fails, use \"significant at a p\u003e0.05 level\" and hope no one notices.",
+	"Year": "2015",
+	"Month": "1",
+	"Day": "26",
+	"News": "",
+	"Transcript": "((A chart with two columns: P-value, which are numbers; and Interpretation, which are text labels. There are multiple numbers per label.))\n((Each set of number values is described as a scene separated by commas, and their corresponding text label as \"text outside of dialogue\".))\n\n[[0.001, 0.01, 0.02, 0.03]]\nHighly significant\n\n[[0.04, 0.049]]\nSignificant\n\n[[0.050]]\nOh crap. Redo calculations.\n\n[[0.051, 0.06]]\nOn the edge of significance\n\n[[0.07, 0.08, 0.09. 0.099]]\nHighly suggestive, significant at the P\u003c0.10 level\n\n[[Greater than or equal to 0.1]]\nHey, look at this interesting subgroup analysis\n\n{{Title text: If all else fails, use \"signifcant at a p\u003e0.05 level\" and hope no one notices.}}",
+	"Img": "https://imgs.xkcd.com/comics/p_values.png"
+}

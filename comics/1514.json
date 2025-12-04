@@ -1,0 +1,13 @@
+{
+	"Num": 1514,
+	"Link": "",
+	"Title": "PermaCal",
+	"SafeTitle": "",
+	"Alt": "The flood of PermaCalNTP leap-second notifications was bad enough, but when people started asking for millisecond resolution, the resulting DDOS brought down the internet.",
+	"Year": "2015",
+	"Month": "4",
+	"Day": "20",
+	"News": "",
+	"Transcript": "[[Two figures converse]]\nFirst: What day is it?\nSecond: Sunday the nineteenth.\nFirst: But you said it was the nineteenth yesterday.\nSecond. It changed AGAIN? Crap, better add another leap day.\n\nCaption: My new simplified calendar system assumes the date never changes, then corrects any drift via leap days.\n\n{{Title text: The flood of PermaCalNTP leap-second notifications was bad enough, but when people started asking for millisecond resolution, the resulting DDOS brought down the internet.}}",
+	"Img": "https://imgs.xkcd.com/comics/permacal.png"
+}

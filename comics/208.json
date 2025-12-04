@@ -1,0 +1,13 @@
+{
+	"Num": 208,
+	"Link": "",
+	"Title": "Regular Expressions",
+	"SafeTitle": "",
+	"Alt": "Wait, forgot to escape a space.  Wheeeeee[taptaptap]eeeeee.",
+	"Year": "2007",
+	"Month": "1",
+	"Day": "10",
+	"News": "",
+	"Transcript": "Narrator: Whenever I learn a new skill I concoct elaborate fantasy scenarios where it lets me save the day.\nWoman: Oh no! The killer must have followed her on vacation!\n[[Woman points to computer]]\nWoman: But to find them we'd need to search through 200MB of emails looking for something formatted like an address!\nMan: It's hopeless!\nOffpanel voice: Everybody stand back.\nOffpanel voice: I know regular expressions.\n[[A man swings in on a rope, toward the computer]]\n\u003c\u003ctap tap\u003e\u003e\n\u003c\u003cPERL!\u003e\u003e\n[[The man swings away, and the other characters cheer]]\n{{rollover text: Wait, forgot to escape a space. Wheeeeee[taptaptap]eeeeee.}}",
+	"Img": "https://imgs.xkcd.com/comics/regular_expressions.png"
+}

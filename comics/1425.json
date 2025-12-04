@@ -1,0 +1,13 @@
+{
+	"Num": 1425,
+	"Link": "",
+	"Title": "Tasks",
+	"SafeTitle": "",
+	"Alt": "In the 60s, Marvin Minsky assigned a couple of undergrads to spend the summer programming a computer to use a camera to identify objects in a scene. He figured they'd have the problem solved by the end of the summer. Half a century later, we're still working on it.",
+	"Year": "2014",
+	"Month": "9",
+	"Day": "24",
+	"News": "",
+	"Transcript": "[[A figure stands behind a woman sitting at a desk with a computer on it.]]\nFigure: When a user takes a photo, the app should check whether they're in a national park...\nWoman programmer: Sure, easy GIS lookup. Gimme a few hours. \nFigure: ... and check whether the photo is of a bird. \nWoman programmer: I'll need a research team and five years.\nIn CS, it can be hard to explain the difference between the easy and the virtually impossible.\n\n{{Title text: In the 60s, Marvin Minsky assigned a couple of undergrads to spend the summer programming a computer to use a camera to identify objects in a scene. He figured they'd have the problem solved by the end of the summer. Half a century later, we're still working on it.}}",
+	"Img": "https://imgs.xkcd.com/comics/tasks.png"
+}

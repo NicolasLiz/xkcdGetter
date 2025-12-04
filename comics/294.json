@@ -1,0 +1,13 @@
+{
+	"Num": 294,
+	"Link": "",
+	"Title": "Bookstore",
+	"SafeTitle": "",
+	"Alt": "You can search it if you want, but you may want to skip the memories of your mom.",
+	"Year": "2007",
+	"Month": "7",
+	"Day": "25",
+	"News": "",
+	"Transcript": "[[Man is standing in a bookstore, looking at a book]]\nMan: This book looks interesting. Maybe I'll buy it.\n[[The man reads the book; a clock appears above showing the passage of time]]\nMan: Oops, I read the whole thing.\nMan: I'll just quietly put it back and go.\n[[Man walks through a security scanner to exit the bookstore]]\n\u003c\u003cBEEP BEEP BEEP\u003e\u003e\nVoice from off-frame: Hey! Your brain set off the sensor!\nMan: I, uhh...\nVoice from off-frame: You have a book in there, don't you!\nMan: Crap.\n{{title text: You can search it if you want, but you may want to skip the memories of your mom.}}",
+	"Img": "https://imgs.xkcd.com/comics/bookstore.png"
+}

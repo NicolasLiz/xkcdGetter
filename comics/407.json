@@ -1,0 +1,13 @@
+{
+	"Num": 407,
+	"Link": "",
+	"Title": "Cheap GPS",
+	"SafeTitle": "",
+	"Alt": "In lieu of mapping software, I once wrote a Perl program which, given a USB GPS receiver and a destination, printed 'LEFT' 'RIGHT' OR 'STRAIGHT' based on my heading.",
+	"Year": "2008",
+	"Month": "4",
+	"Day": "7",
+	"News": "",
+	"Transcript": "[[Guy driving down the road, with a GPS reading \"COLD\"]] \nGPS: COLD... WARM... HOT! COLD...\n{{title text: In lieu of mapping software, I once wrote a Perl program which, given a USB GPS receiver and a destination, printed 'LEFT' 'RIGHT' OR 'STRAIGHT' based on my heading.}}",
+	"Img": "https://imgs.xkcd.com/comics/cheap_gps.png"
+}

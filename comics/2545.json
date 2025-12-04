@@ -1,0 +1,13 @@
+{
+	"Num": 2545,
+	"Link": "",
+	"Title": "Bayes' Theorem",
+	"SafeTitle": "",
+	"Alt": "P((B|A)|(A|B)) represents the probability that you'll mix up the order of the terms when using Bayesian notation.",
+	"Year": "2021",
+	"Month": "11",
+	"Day": "22",
+	"News": "",
+	"Transcript": "",
+	"Img": "https://imgs.xkcd.com/comics/bayes_theorem.png"
+}

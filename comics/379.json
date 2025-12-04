@@ -1,0 +1,13 @@
+{
+	"Num": 379,
+	"Link": "",
+	"Title": "Forgetting",
+	"SafeTitle": "",
+	"Alt": "Of course, the assert doesn't work.",
+	"Year": "2008",
+	"Month": "2",
+	"Day": "4",
+	"News": "",
+	"Transcript": "[[Man sits at computer, coding]]\nText on computer: prev-\u003enext = toDelete-\u003enext;\ndelete toDelete;\n\nif only forgetting were \n\nthis easy for me\nMan at computer: \u003c\u003csniff\u003e\u003e\n[[Man at computer lowers his head into his hands and cries]]\n[[Man types again]]\nText on computer: assert \"It's going to be okay.\";\n{{title text: Of course, the assert doesn't work.}}",
+	"Img": "https://imgs.xkcd.com/comics/forgetting.png"
+}

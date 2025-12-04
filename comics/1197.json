@@ -1,0 +1,13 @@
+{
+	"Num": 1197,
+	"Link": "",
+	"Title": "All Adobe Updates",
+	"SafeTitle": "",
+	"Alt": "ALERT: Some pending mandatory software updates require version 21.1.2 of the Oracle/Sun Java(tm) JDK(tm) Update Manager Runtime Environment Meta-Updater, which is not available for your platform.",
+	"Year": "2013",
+	"Month": "4",
+	"Day": "10",
+	"News": "",
+	"Transcript": "[[A figure sits at his laptop, reading a dialog box on the screen\nAdobe Update: There is an update for Adobe Download Manager. This update will allow you to download new updates to the Adobe update downloader. [OK] [Download]\n\n{{Title text: ALERT: Some pending mandatory software updates require version 21.1.2 of the Oracle\nSun Java(tm) JDK(tm) Update Manager Runtime Environment Meta-Updater, which is not available for your platform.}}",
+	"Img": "https://imgs.xkcd.com/comics/all_adobe_updates.png"
+}

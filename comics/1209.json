@@ -1,0 +1,13 @@
+{
+	"Num": 1209,
+	"Link": "",
+	"Title": "Encoding",
+	"SafeTitle": "",
+	"Alt": "I don't see how; the C0 block is right there at the beginning.",
+	"Year": "2013",
+	"Month": "5",
+	"Day": "8",
+	"News": "",
+	"Transcript": "[[He and she are holding radios and looking up.]]\nHe: No, the combining diacritics go OVER the interrobang!\nShe: Oh jeez, I think he's lost control.\n\nThe skywriter we hired has terrible unicode support.\n\n{{Title text: I don't see how; the C0 block is right there at the beginning.}}",
+	"Img": "https://imgs.xkcd.com/comics/encoding.png"
+}

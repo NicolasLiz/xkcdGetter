@@ -1,0 +1,13 @@
+{
+	"Num": 221,
+	"Link": "",
+	"Title": "Random Number",
+	"SafeTitle": "",
+	"Alt": "RFC 1149.5 specifies 4 as the standard IEEE-vetted random number.",
+	"Year": "2007",
+	"Month": "2",
+	"Day": "9",
+	"News": "",
+	"Transcript": "int getRandomNumber()\n{\n  return 4; \n chosen by fair dice roll.\n               \n guarenteed to be random.\n}\n{{title text: RFC 1149.5 specifies 4 as the standard IEEE-vetted random number.}}",
+	"Img": "https://imgs.xkcd.com/comics/random_number.png"
+}

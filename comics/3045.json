@@ -1,0 +1,13 @@
+{
+	"Num": 3045,
+	"Link": "",
+	"Title": "AlphaMove",
+	"SafeTitle": "",
+	"Alt": "It struggles a little with complex positions, like when there are an even number of moves and it has to round down, but when run against itself it's capable of finding some novelties. At one point I saw six knights on the board at once; Stockfish rarely exceeds four.",
+	"Year": "2025",
+	"Month": "1",
+	"Day": "31",
+	"News": "",
+	"Transcript": "",
+	"Img": "https://imgs.xkcd.com/comics/alphamove.png"
+}
